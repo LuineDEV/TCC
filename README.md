@@ -4,7 +4,15 @@ Protótipo acadêmico para TCC com foco em classificação local de e-mails usan
 
 ## Entrega para avaliação
 
-A [versão de avaliação](https://github.com/LuineDEV/TCC/releases/tag/entrega-tcc-2026-11) reúne a demonstração portátil para Windows 64 bits, o vídeo, a monografia em PDF e os resultados do experimento piloto. Os arquivos estão disponíveis sem login.
+A [release de demonstração](https://github.com/LuineDEV/TCC/releases/tag/entrega-tcc-2026-11) reúne o aplicativo portátil para Windows 64 bits, o vídeo e os resultados do piloto. O PDF anexado àquela release é a versão anterior da monografia; para a revisão acadêmica mais recente, use os arquivos abaixo.
+
+### Monografia revisada - 28/11/2026
+
+A versão revisada tem 52 páginas no total, com 38 páginas de conteúdo principal. O pacote de evidências contém código, testes e dados sintéticos para reprodução; não inclui credenciais nem mensagens pessoais.
+
+- [Monografia revisada (PDF)](output/entrega/monografia_revisada_28nov/Mail_Desk_Monografia_Revisada.pdf)
+- [Monografia revisada (Word)](output/entrega/monografia_revisada_28nov/Mail_Desk_Monografia_Revisada.docx)
+- [Pacote de evidências e reprodução](output/entrega/monografia_revisada_28nov/Mail_Desk_Evidencias.zip)
 
 1. Baixe `MailDesk_Demo_Windows_x64.zip`, extraia todo o conteúdo e abra `MailDesk.exe`. Mantenha a pasta `_internal` junto ao executável.
 2. Em **Ações**, clique em **Carregar exemplos**. Depois, use **Importar CSV** e escolha `demonstracao_sem_rotulo.csv`, incluído com o executável.
