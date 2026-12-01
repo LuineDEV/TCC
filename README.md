@@ -6,13 +6,13 @@ Protótipo acadêmico para TCC com foco em classificação local de e-mails usan
 
 A [release de demonstração](https://github.com/LuineDEV/TCC/releases/tag/entrega-tcc-2026-11) reúne o aplicativo portátil para Windows 64 bits, o vídeo e os resultados do piloto. O PDF anexado àquela release é a versão anterior da monografia; para a revisão acadêmica mais recente, use os arquivos abaixo.
 
-### Monografia revisada no modelo da UVA
+### Monografia final para avaliação
 
-A versão atual para avaliação segue o modelo da disciplina e tem 55 páginas no total, com 40 páginas da introdução à conclusão. O pacote de evidências contém código, testes e dados sintéticos para reprodução; não inclui credenciais nem mensagens pessoais.
+A versão final para avaliação segue o modelo da disciplina, tem 55 páginas no total (40 da introdução à conclusão) e inclui a declaração de uso de IA generativa na seção 4.7. O pacote de evidências registra os testes e fornece os dados sintéticos e os scripts de reprodução do piloto exploratório. Não inclui credenciais nem mensagens pessoais.
 
-- [Monografia revisada (PDF)](output/entrega/monografia_modelo_uva/Mail_Desk_Monografia_UVA_40_Paginas.pdf)
-- [Monografia revisada (Word)](output/entrega/monografia_modelo_uva/Mail_Desk_Monografia_UVA_40_Paginas.docx)
-- [Pacote de evidências e reprodução](output/entrega/monografia_revisada_28nov/Mail_Desk_Evidencias.zip)
+- [Monografia final (PDF)](https://github.com/LuineDEV/TCC/releases/download/entrega-tcc-2026-11-revisada/Mail_Desk_Monografia_Entrega_Final.pdf)
+- [Monografia final (Word)](https://github.com/LuineDEV/TCC/releases/download/entrega-tcc-2026-11-revisada/Mail_Desk_Monografia_Entrega_Final.docx)
+- [Pacote final de evidências](https://github.com/LuineDEV/TCC/releases/download/entrega-tcc-2026-11-revisada/Mail_Desk_Evidencias_Final.zip)
 
 ### Demonstração do aplicativo no Windows
 
